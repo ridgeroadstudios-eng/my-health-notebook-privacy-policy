@@ -1,6 +1,6 @@
 # HealthTracker Privacy Policy
 
-**Effective date:** December 7, 2026  
+**Effective date:** December 7, 2026
 **Developer and publisher:** Dean Bergstrom (Ridge Road Studios)
 
 HealthTracker is a personal notebook for organizing health information and reminders. It is not a medical service and does not provide medical advice, diagnosis, or treatment recommendations.
