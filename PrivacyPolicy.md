@@ -1,6 +1,6 @@
 # HealthTracker Privacy Policy
 
-**Effective date:** December 7, 2026
+**Effective date:** December 9, 2026
 **Developer and publisher:** Dean Bergstrom (Ridge Road Studios)
 
 HealthTracker is a personal notebook for organizing health information and reminders. It is not a medical service and does not provide medical advice, diagnosis, or treatment recommendations.
@@ -13,7 +13,9 @@ You can create profiles for people using the notebook. Profile fields include na
 
 Profiles and notebook records are stored in the app’s local data store on your Apple device. The app uses them to display your notebook and schedule local reminders. HealthTracker does not send notebook records to Ridge Road Studios’ servers, and an account is not required for these features.
 
-The app has no advertising or third-party analytics SDKs and does not use notebook information for advertising or tracking. The privacy policy link opens a public webpage when you choose to view it. If you choose to email support, your email and anything you include are handled by your email provider and the recipient. Do not send health details or notebook exports in support email.
+HealthTracker does not automatically sync notebook data between devices or share it with caregivers. The app has no advertising or third-party analytics SDKs and does not use notebook information for advertising or tracking. If you choose to email support, your email and anything you include are handled by your email provider and the recipient. Do not send health details or notebook exports in support email.
+
+If you tap a care team member’s phone number or email address, your device opens the corresponding system communication app with that contact information. A call or message is sent only if you choose to continue. Your carrier, email provider, and any recipient handle communications under their own terms.
 
 Apple may include app data in device backups according to your device and iCloud backup settings. Apple’s backup service is governed by Apple’s terms and privacy policy. Files you export may be stored by the file destination or service you choose.
 
@@ -37,7 +39,7 @@ You can also create a JSON archive for selected history records or print selecte
 
 ## Retention and deletion
 
-Notebook records and profiles remain on your device until you delete individual records, permanently delete a person and that person’s records, erase the local notebook, or remove the app. Individual deletion requires confirmation and applies to the selected record. Deleting a medicine cancels its reminders and queued dose actions; separately stored dose-history and side-effect records are kept. Deleting a care provider does not delete appointments or medicines that refer to it.
+Notebook records and profiles remain on your device until you delete individual records, permanently delete a person and that person’s records, erase the local notebook, or remove the app. Person deletion requires confirmation; when deleting the only person, HealthTracker creates a new empty profile after removing that person and their local records. Exported JSON copies are not affected. Individual record deletion requires confirmation and applies to the selected record. Deleting a medicine cancels its reminders and queued dose actions; separately stored dose-history and side-effect records are kept. Deleting a care provider does not delete appointments or medicines that refer to it. Removing the app removes its local data according to the operating system’s behavior, but does not remove exported files, backups, or copies made outside the app.
 
 The **Erase all local notebook data** control removes all notebook records and profiles on the device, clears this app’s pending and delivered notifications and queued dose actions, and resets app-lock and text-size preferences. It does not erase files you exported, copies in Apple device backups, or existing iCloud shares and copies created by earlier versions. This version cannot revoke access to those earlier shares.
 
