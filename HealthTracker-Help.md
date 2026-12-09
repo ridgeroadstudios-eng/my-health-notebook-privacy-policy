@@ -98,4 +98,4 @@ Record areas provide edit and delete controls for saved entries. Review the conf
 
 ## Get help
 
-Open the **Privacy policy** link at the bottom of the home screen to read how Health Tracker handles data. Contact Ridge Road Studios at [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com) for support. Include your device model, app version, and the steps that led to the issue. Do not include health details or notebook exports in a support email.
+Open the **Privacy Policy** link at the bottom of the home screen to read how Health Tracker handles data. Contact Ridge Road Studios at [ridgeroadapps@gmail.com](mailto:ridgeroadapps@gmail.com) for support. Include your device model, app version, and the steps that led to the issue. Do not include health details or notebook exports in a support email.
